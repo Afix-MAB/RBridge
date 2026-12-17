@@ -17,7 +17,7 @@ Es podrà accedir directament al hardware gràcies al servei, possiblement es po
 
 Hi ha la possibilitat que un grup d'empreses en un edifici estiguin darrere d'una CG-NAT, ja que alguns [operadors](https://www.redeszone.net/tutoriales/redes-cable/operadores-usan-cg-nat-internet/) n'utilitzen aquesta, com per exemple, MasOrange, Digi, Movistar o O2.
 
-Per això, des de fora de la xarxa no es podria arribar a accedir als equips. Teòricament es podrien obrir ports al router, però seria molt insegur, ja que s'exposaria un servei directament a internet.
+Per això, des de fora de la xarxa no es podria arribar a accedir als equips.
 
 ## Objectiu
 
